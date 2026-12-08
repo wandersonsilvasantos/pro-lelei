@@ -1,0 +1,2 @@
+// Pró Lelei™ — calculator.js
+const mean=a=>a.every(v=>v!=='')?a.reduce((s,v)=>s+v,0)/a.length:null,um=(s,i)=>mean(s.g[i].slice(0,d.counts[i])),fm=s=>{let a=[0,1,2].map(i=>um(s,i));return a.includes(null)?null:mean(a)},fmt=n=>n===null?'—':n.toFixed(2).replace('.',','),status=s=>s.absent?'Não frequenta':fm(s)===null?'Pendente':fm(s)>=d.cut?'Aprovado':'Abaixo da média',clamp=n=>Math.min(10,Math.max(0,n));

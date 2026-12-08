@@ -1,0 +1,47 @@
+:root{--primaria:#51417e;--fundo:#f8f7fc;--zebra:#efecf7;--ausente:#fff0b3;}
+*{box-sizing:border-box}
+body{margin:auto;max-width:1100px;padding:14px;font:15px system-ui;color:#302a43;background:var(--fundo)}
+header{background:var(--primaria);color:white;padding:22px;border-radius:16px}
+h1{font-size:25px;margin:0}
+sup{font-size:11px}
+button,input,select{font:inherit;border:1px solid #d8d1e6;border-radius:8px;padding:10px;background:white;color:inherit}
+button{cursor:pointer;font-weight:600}
+button.active,.primary{background:var(--primaria);color:white}
+nav,.line{display:flex;gap:7px;flex-wrap:wrap;margin:12px 0}
+nav button{flex:1}
+.panel{background:white;border-radius:12px;padding:14px;margin:12px 0}
+label{font-size:12px;display:block}
+input{min-width:0}
+#name{flex:1;width:120px}
+.scroll{overflow:auto}
+table{border-collapse:collapse;width:100%;white-space:nowrap;font-size:13px}
+th{background:var(--primaria);color:white}
+td,th{padding:9px 5px;text-align:center}
+tbody tr:nth-child(even){background:var(--zebra)}
+tbody tr:nth-child(odd){background:white}
+tbody tr.absent{background:var(--ausente)}
+td.name{text-align:left;white-space:normal;min-width:110px}
+.step{display:flex;gap:2px;justify-content:center}
+.step button{padding:0;width:29px;height:38px;background:#e5dff1;font-size:19px}
+.step input{width:47px;text-align:center;padding:4px}
+.avg{font-weight:bold;color:var(--primaria)}
+.good{color:#16713e}
+.bad{color:#a52b40}
+.muted{color:#736b86;font-size:12px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.grid .step button{width:42px;height:52px}
+.grid .step input{width:65px;font-size:24px}
+.result{text-align:center;background:#ede8f8;padding:22px;border-radius:12px;font-size:48px;color:var(--primaria);font-weight:bold}
+footer{text-align:center;font-size:12px;margin:20px}
+ [hidden]{display:none!important}
+@media print{body{max-width:none;background:white}
+#app{display:none}
+#report{display:block!important}
+table{font-size:9px}
+td,th{padding:5px 2px}
+tr{break-inside:avoid}
+*{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+@page{size:A4 landscape;margin:8mm}
+}
+
+@media(max-width:480px){body{padding:9px}header{padding:16px}.grid .step input{width:48px}.grid .step button{width:32px}nav button{padding:9px 4px;font-size:13px}}

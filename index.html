@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Calculadora de Média da Pró Lelei™</title>
+<link rel="stylesheet" href="style.css">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#51417e">
+<link rel="apple-touch-icon" href="assets/icon-192.png">
+</head>
+<body>
+<div id="app">
+<header>
+<small>DIÁRIO ESCOLAR · PRÓ LELEI™</small>
+<h1 id="heading">Tabelas de média de ...</h1>Ensinar com carinho. Calcular com facilidade.</header>
+<nav>
+<button id="st" class="active">Planilha</button>
+<button id="ct">Calculadora rápida</button>
+</nav>
+<section id="sheet">
+<div class="panel line">
+<div style="flex:1">
+<label for="materia">Matéria</label>
+<input id="materia" placeholder="Ex.: Matemática" style="width:100%">
+<label for="turma">Turma</label>
+<input id="turma" style="width:100%">
+</div>
+<div>
+<label>Média mínima</label>
+<input id="cut" type="number" min="0" max="10" step="0.5" style="width:90px">
+</div>
+</div>
+<p id="stats">
+</p>
+<div class="line">
+<input id="name" placeholder="Nome do aluno">
+<button class="primary" id="add">+ Aluno</button>
+</div>
+<nav id="units">
+</nav>
+<div class="line">
+<select id="count">
+<option value="3">3 notas</option>
+<option value="4">4 notas</option>
+</select>
+</div>
+<div class="scroll">
+<table id="table">
+</table>
+</div>
+<p class="muted">☑ Não frequenta: linha amarela. Deslize para o lado para ver todas as notas.</p>
+<div class="panel">
+<b>Salvar e exportar</b>
+<p id="saved" class="muted" role="status">
+</p>
+<div class="line">
+<button id="pdf">PDF</button>
+<button id="png">Imagem PNG</button>
+<button id="csv">Planilha CSV</button>
+</div>
+<div class="line">
+<button id="backup">Salvar backup</button>
+<button id="restore">Abrir backup</button>
+<input id="file" type="file" accept=".json" hidden>
+</div>
+</div>
+</section>
+<section id="calc" hidden>
+<div class="panel">
+<nav>
+<button id="three">3 notas</button>
+<button id="four">4 notas</button>
+</nav>
+<div class="grid" id="cg">
+</div>
+<p class="muted">Média das notas</p>
+<div class="result" id="answer">—</div>
+<button id="clear" style="width:100%;margin-top:12px">Limpar notas</button>
+</div>
+</section>
+<p id="storageStatus" class="muted" role="status">
+</p>
+<footer>Pró Lelei™</footer>
+</div>
+<section id="report" hidden>
+</section>
+<script src="storage.js"></script>
+<script src="calculator.js"></script>
+<script src="app.js"></script>
+<script src="export.js"></script>
+<script src="main.js"></script>
+</body></html>
